@@ -1,0 +1,45 @@
+Summary
+  Generated on: 17-12-2026 - 10:17:19
+  Coverage date: 17-12-2026 - 10:17:19
+  Parser: Cobertura
+  Assemblies: 1
+  Classes: 23
+  Files: 18
+  Line coverage: 98.9%
+  Covered lines: 1017
+  Uncovered lines: 11
+  Coverable lines: 1028
+  Total lines: 1983
+  Branch coverage: 96% (144 of 150)
+  Covered branches: 144
+  Total branches: 150
+  Method coverage: 99.5% (231 of 232)
+  Full method coverage: 97.8% (227 of 232)
+  Covered methods: 231
+  Fully covered methods: 227
+  Total methods: 232
+
+QuickCommerceApp                                           98.9%
+  QuickCommerceApp.Dao.BestSellingProductReportItem         100%
+  QuickCommerceApp.Dao.CartItemRequest                      100%
+  QuickCommerceApp.Dao.DarkStoreServiceImpl                99.3%
+  QuickCommerceApp.Dao.ExpiredStockReportItem               100%
+  QuickCommerceApp.Dao.LowStockReportItem                   100%
+  QuickCommerceApp.Dao.RestockSuggestion                    100%
+  QuickCommerceApp.Dao.StockBatchView                       100%
+  QuickCommerceApp.Entity.Coupon                            100%
+  QuickCommerceApp.Entity.Customer                          100%
+  QuickCommerceApp.Entity.DarkStore                         100%
+  QuickCommerceApp.Entity.Order                             100%
+  QuickCommerceApp.Entity.OrderItem                         100%
+  QuickCommerceApp.Entity.Product                           100%
+  QuickCommerceApp.Entity.Rider                             100%
+  QuickCommerceApp.Entity.StockBatch                        100%
+  QuickCommerceApp.Exceptions.EntityNotFoundException       100%
+  QuickCommerceApp.Exceptions.ExpiredBatchException         100%
+  QuickCommerceApp.Exceptions.InsufficientStockException    100%
+  QuickCommerceApp.Exceptions.InvalidCouponException        100%
+  QuickCommerceApp.Exceptions.InvalidOrderStateException    100%
+  QuickCommerceApp.Exceptions.QuickCommerceException        100%
+  QuickCommerceApp.Util.DbConnectionUtil                    100%
+  QuickCommerceApp.Util.DbPropertyReader                   75.8%
